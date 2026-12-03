@@ -182,7 +182,7 @@ h3 { margin: 0 0 0.2rem; font-size: 1.3rem; line-height: 1.25; font-weight: 700;
 .tools dt { margin-bottom: 0.15rem; }
 .tools dd { margin: 0; }
 
-.elsewhere { display: flex; gap: 1.25rem; margin-top: 1.25rem !important; font-family: var(--sans); }
+.elsewhere { display: flex; flex-wrap: wrap; gap: 0.75rem; margin-top: 1.25rem !important; font-family: var(--sans); }
 
 .footer {
   padding-block: 2rem 3rem;
